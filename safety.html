@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safety · Chores</title>
+<meta name="description" content="How Chores keeps students and families safe. Verified accounts, parent consent, district admins and reporting on every profile.">
+<link rel="canonical" href="https://choresnearme.com/safety.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Chores" />
+<meta property="og:title" content="Safety · Chores" />
+<meta property="og:description" content="How Chores keeps students and families safe. Verified accounts, parent consent, district admins and reporting on every profile." />
+<meta property="og:url" content="https://choresnearme.com/safety.html" />
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1B4332;--gm:#2D6A4F;--gl:#52B788;--gp:#D8F3DC;--cream:#F8F4EF;--sand:#EDE8E1;--text:#1A1A1A;--muted:#6B7280;--white:#fff;--border:#E5E0D8;}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:"DM Sans",sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden;}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:0 72px;height:72px;background:rgba(248,244,239,.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:box-shadow .3s;}
+nav.scrolled{box-shadow:0 4px 32px rgba(0,0,0,.07);}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Playfair Display",serif;font-size:22px;font-weight:800;color:var(--green);letter-spacing:-.5px;}
+.nav-logo img{border-radius:8px;}
+.nav-links{display:flex;gap:8px;list-style:none;align-items:center;}
+.nav-links a{text-decoration:none;color:var(--muted);font-size:14px;font-weight:500;padding:8px 16px;border-radius:50px;transition:all .2s;}
+.nav-links a:hover{color:var(--green);background:var(--gp);}
+.nav-links a.active{color:var(--green);font-weight:600;background:var(--gp);}
+.nav-cta{background:var(--green)!important;color:#fff!important;font-weight:600!important;}
+.nav-cta:hover{background:var(--gm)!important;color:#fff!important;transform:translateY(-1px);box-shadow:0 6px 20px rgba(27,67,50,.3)!important;}
+.page{padding-top:72px;min-height:100vh;}
+footer{background:var(--text);padding:40px 72px;}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+.footer-logo{font-family:"Playfair Display",serif;font-size:20px;font-weight:800;color:#fff;}
+.footer-links{display:flex;gap:28px;list-style:none;}
+.footer-links a{color:rgba(255,255,255,.45);text-decoration:none;font-size:13px;transition:color .2s;}
+.footer-links a:hover{color:#fff;}
+.footer-copy{font-size:12px;color:rgba(255,255,255,.25);}
+.nav-burger{display:none;background:none;border:none;cursor:pointer;padding:6px;flex-direction:column;gap:5px;}
+.nav-burger span{display:block;width:22px;height:2px;background:var(--green);border-radius:2px;transition:all .3s;}
+@media(max-width:768px){
+  nav{padding:0 20px;}
+  .nav-burger{display:flex;}
+  .nav-links{display:none;flex-direction:column;align-items:stretch;position:fixed;top:72px;left:0;right:0;background:rgba(248,244,239,.98);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:12px 16px 20px;gap:4px;z-index:199;}
+  .nav-links.open{display:flex;}
+  .nav-links a{font-size:16px;padding:12px 16px;border-radius:12px;}
+  footer{padding:32px 20px;}
+  .footer-inner{flex-direction:column;gap:20px;text-align:center;}
+  .footer-links{justify-content:center;flex-wrap:wrap;gap:14px;}
+  .privacy-hero{padding:52px 24px 44px!important;}
+  .privacy-body{padding:40px 24px 80px!important;}
+}
+
+/* Reuse privacy/terms styles */
+.privacy-hero{background:var(--green);padding:80px 100px 60px;}
+.privacy-hero h1{font-family:"Playfair Display",serif;font-size:clamp(32px,4vw,52px);font-weight:800;color:#fff;letter-spacing:-1px;line-height:1.1;margin-bottom:14px;}
+.privacy-hero p{font-size:16px;color:rgba(255,255,255,.7);line-height:1.7;max-width:560px;}
+.privacy-hero .updated{display:inline-block;background:rgba(255,255,255,.12);color:rgba(255,255,255,.65);font-size:12px;font-weight:600;padding:5px 14px;border-radius:50px;margin-bottom:20px;letter-spacing:.6px;}
+.privacy-body{max-width:780px;margin:0 auto;padding:60px 40px 100px;}
+.privacy-section{margin-bottom:48px;}
+.privacy-section h2{font-family:"Playfair Display",serif;font-size:22px;font-weight:800;color:var(--green);margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--gp);}
+.privacy-section p,.privacy-section li{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:12px;}
+.privacy-section ul,.privacy-section ol{padding-left:20px;}
+.privacy-section li{margin-bottom:6px;}
+.privacy-section strong{color:var(--text);font-weight:600;}
+.highlight-box{background:var(--gp);border-radius:16px;padding:20px 24px;border-left:4px solid var(--gl);margin-bottom:16px;}
+.highlight-box p{margin:0;color:var(--gm);font-weight:500;}
+.highlight-box strong{color:var(--green);}
+.cta-button{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:50px;font-size:15px;margin-top:8px;transition:all .2s;}
+.cta-button:hover{background:var(--gm);transform:translateY(-1px);box-shadow:0 6px 20px rgba(27,67,50,.3);}
+</style>
+</head>
+<body>
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="favicon.ico" width="30" height="30" alt="Chores">
+    Chores
+  </a>
+  <button class="nav-burger" id="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="how.html">How It Works</a></li>
+    <li><a href="features.html">Features</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="safety.html" class='active'>Safety</a></li>
+    <li><a href="download.html">Get the App</a></li>
+    <li><a href="mailto:districts@choresnearme.com?subject=Chores%20for%20our%20district" class="nav-cta">Contact Us</a></li>
+  </ul>
+</nav>
+<div class="page">
+  <div class="privacy-hero">
+    <div class="updated">Safety</div>
+    <h1>How Chores keeps students and families safe</h1>
+    <p>Chores runs inside your school. Every account belongs to a student with a school email or a family your district approved, and your district's admins see and act on every report.</p>
+  </div>
+  <div class="privacy-body">
+    <div class="privacy-section">
+      <h2>Only verified users</h2>
+      <p>Students sign up with their school email, which puts them in their own district automatically. Families join through their district's sign up link, and the district's admins approve each family before they can post a job, hire anyone or send a message. The Household Verification form on the sign up page tells the district the family's address and anything a student should know about the home, like pets or a pool. Chores doesn't run background checks. The check is that someone at your district approves every family.</p>
+    </div>
+    <div class="privacy-section">
+      <h2>Parents stay informed</h2>
+      <p>Students under 18 need a parent or guardian's consent, which a parent gives on the Parent/Guardian Consent form on the sign up page. A parent can also link their own family account to their student and read their messages once the student says yes. Or a student can just add a parent's email, and that parent gets a heads up whenever the student starts a new conversation, without the messages themselves.</p>
+    </div>
+    <div class="privacy-section">
+      <h2>Anyone can report or block, anytime</h2>
+      <p>Every profile and every conversation has a report button and a block button. Reports go to your district's Chores admins, who can suspend an account right away. You can also email <a href="mailto:support@choresnearme.com" style="color:var(--green);font-weight:600;">support@choresnearme.com</a>, and we usually answer within a day.</p>
+    </div>
+    <div class="privacy-section">
+      <h2>Money never runs through the app</h2>
+      <p>Families pay students directly, the way you'd pay a neighbor kid who mowed your lawn. Chores never holds anyone's money or card details, and it's free for families and students. After a job the app may ask the family what they paid, so the district can see how much its students earned in total. Answering is optional.</p>
+    </div>
+    <div class="privacy-section">
+      <h2>Tips for a first job</h2>
+      <p>For a first job with a new family, bring a parent along if you can. Agree on the job and the pay in the app before it starts, and tell a parent where you're going and when you'll be back. Students don't drive anyone, ride with families or do anything overnight. If anything feels off, leave and report it.</p>
+    </div>
+    <div class="privacy-section">
+      <h2>Questions</h2>
+      <p>Email <a href="mailto:support@choresnearme.com" style="color:var(--green);font-weight:600;">support@choresnearme.com</a> or talk to your district's Chores admins. You can also read the <a href="https://app.choresnearme.com/privacy" style="color:var(--green);font-weight:600;">Privacy Policy</a>, the <a href="https://app.choresnearme.com/terms" style="color:var(--green);font-weight:600;">Terms</a> and the <a href="https://app.choresnearme.com/community-standards" style="color:var(--green);font-weight:600;">Community Standards</a>.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Chores</div>
+    <ul class="footer-links">
+      <li><a href="how.html">How It Works</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="download.html">Get the App</a></li>
+      <li><a href="mailto:districts@choresnearme.com?subject=Chores%20for%20our%20district">Contact</a></li>
+      <li><a href="safety.html">Safety</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="schools.html">For Schools</a></li>
+      <li><a href="https://app.choresnearme.com/privacy">Privacy</a></li>
+      <li><a href="https://app.choresnearme.com/terms">Terms</a></li>
+      <li><a href="https://app.choresnearme.com/community-standards">Community Standards</a></li>
+    </ul>
+    <div class="footer-copy">&copy; 2026 Chores App LLC</div>
+  </div>
+</footer>
+<script>
+window.addEventListener("scroll",()=>{document.getElementById("nav").classList.toggle("scrolled",window.scrollY>20);});
+document.getElementById('nav-burger').addEventListener('click',()=>{document.getElementById('nav-links').classList.toggle('open');});
+</script>
+</body>
+</html>
